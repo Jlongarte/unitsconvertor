@@ -1,0 +1,102 @@
+/*1 meter = 3.281 feet
+1 liter = 0.264 gallon
+1 kilogram = 2.204 pound */
+
+* {
+  padding: 0;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-transform: uppercase;
+}
+.main-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(178, 107, 244);
+  color: white;
+  gap: 20px;
+  padding: 5rem;
+  height: 50vh;
+}
+
+input {
+  height: 60px;
+  padding: 5px;
+}
+
+button {
+  padding: 10px 40px;
+}
+
+.second-section {
+  background-color: lightgray;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+fieldset {
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: white;
+  color: rgb(178, 107, 244);
+  padding: 40px;
+  border-radius: 40px;
+}
+
+.radios {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+#resultado {
+  background-color: white;
+  width: 60%;
+  height: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 40px;
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .main-section {
+    padding: 1rem;
+    
+  }
+
+  
+
+/* Móvil */
+@media (max-width: 767px) {
+  .main-section {
+    padding: 1rem;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+  }
+
+  h1 {
+    text-align: center;
+  }
+.radios {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+}

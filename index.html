@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+    <title>Units Convertor</title>
+</head>
+
+<body>
+    <main>
+        <section class="main-section">
+            <h1>Units Convertor</h1>
+            <input id="inputValue" placeholder="Write a number">
+            <fieldset>
+                <h2>Select a value to convert your units</h2>
+                <div class="radios">
+                    <input type="radio" id="feet" name="conversion" value="feet" />
+                    <label for="feet">Meter to Feet</label>
+
+                    <input type="radio" id="gallon" name="conversion" value="gallon" />
+                    <label for="gallon">Liter to Gallon</label>
+
+                    <input type="radio" id="pound" name="conversion" value="pound" />
+                    <label for="pound">Kilogram to Pound</label>
+                </div>
+                <div>
+                    <button type="button" id="convertBtn">Convert</button>
+                </div>
+            </fieldset>
+
+        </section>
+
+        <section class="second-section">
+            <p id="resultado"></p>
+        </section>
+    </main>
+
+
+</body>
+
+</html>
